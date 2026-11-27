@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-11-26T13:56:41+00:00`
+Actualizado: `2026-11-27T13:55:25+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **37**
-- Fuentes totales incluidas: **79**
+- Canales con al menos una fuente: **39**
+- Fuentes totales incluidas: **83**
 
 ## Fuentes encontradas
 
@@ -14,11 +14,13 @@ Actualizado: `2026-11-26T13:56:41+00:00`
 - Teledeporte: 2
 - Clan: 4
 - TRECE: 3
+- Squirrel: 1
+- BOM Cine: 1
 - El Toro TV: 2
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 1
+- Real Madrid TV: 3
 - Telemadrid: 1
 - La Otra: 1
 - Canal Sur Andalucía: 3
@@ -64,8 +66,6 @@ Actualizado: `2026-11-26T13:56:41+00:00`
 - Boing
 - DKISS
 - Ten
-- Squirrel
-- BOM Cine
 - GOL Play
 - Euronews
 - Aragón TV
@@ -80,7 +80,7 @@ Actualizado: `2026-11-26T13:56:41+00:00`
 
 ## Listas consultadas
 
-- TDTChannels: ok — 574 entradas
+- TDTChannels: ok — 576 entradas
 - IPTV-org España: ok — 308 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 576 entradas
@@ -88,13 +88,11 @@ Actualizado: `2026-11-26T13:56:41+00:00`
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 54
+- Comprobados (manifiesto y fragmento): 58
 - Conservados por restricción geográfica, sin comprobar: 25
-- Descartados: 36
+- Descartados: 32
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 1 (IPTV-org España): Descartado — HTTP Error 404: Not Found
-- La 1 (IPTV-org España): Descartado — HTTP Error 403: Forbidden
 - La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
@@ -120,8 +118,6 @@ Actualizado: `2026-11-26T13:56:41+00:00`
 - BOM Cine (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (TDTChannels): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (IPTV-org España): Descartado — <urlopen error timed out>
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
