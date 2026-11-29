@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-11-28T13:04:01+00:00`
+Actualizado: `2026-11-29T13:27:18+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **82**
+- Canales con al menos una fuente: **40**
+- Fuentes totales incluidas: **84**
 
 ## Fuentes encontradas
 
@@ -16,11 +16,12 @@ Actualizado: `2026-11-28T13:04:01+00:00`
 - TRECE: 3
 - Squirrel: 1
 - BOM Cine: 1
+- Euronews: 1
 - El Toro TV: 2
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 2
+- Real Madrid TV: 3
 - Telemadrid: 1
 - La Otra: 1
 - Canal Sur Andalucía: 3
@@ -67,7 +68,6 @@ Actualizado: `2026-11-28T13:04:01+00:00`
 - DKISS
 - Ten
 - GOL Play
-- Euronews
 - Aragón TV
 - IB3
 - TPA
@@ -81,16 +81,16 @@ Actualizado: `2026-11-28T13:04:01+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 576 entradas
-- IPTV-org España: ok — 314 entradas
+- IPTV-org España: ok — 319 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 58
+- Comprobados (manifiesto y fragmento): 60
 - Conservados por restricción geográfica, sin comprobar: 24
-- Descartados: 33
+- Descartados: 32
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (IPTV-org España): Descartado — HTTP Error 404: Not Found
@@ -116,8 +116,7 @@ Actualizado: `2026-11-28T13:04:01+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
-- Euronews (TDTChannels): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
+- Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found

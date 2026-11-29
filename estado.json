@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T13:04:01+00:00",
+  "generated_at_utc": "2026-11-29T13:27:18+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -19,7 +19,7 @@
     }
   ],
   "requested_channels": 62,
-  "available_channels": 39,
+  "available_channels": 40,
   "missing_channels": [
     "Antena 3",
     "Cuatro",
@@ -38,7 +38,6 @@
     "DKISS",
     "Ten",
     "GOL Play",
-    "Euronews",
     "Aragón TV",
     "IB3",
     "TPA",
@@ -54,11 +53,12 @@
     "TRECE": 3,
     "Squirrel": 1,
     "BOM Cine": 1,
+    "Euronews": 1,
     "El Toro TV": 2,
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
-    "Real Madrid TV": 2,
+    "Real Madrid TV": 3,
     "Telemadrid": 1,
     "La Otra": 1,
     "Canal Sur Andalucía": 3,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 82,
+  "total_stream_sources": 84,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 314
+      "entries": 319
     },
     {
       "name": "Free-TV España",
@@ -115,10 +115,10 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 115,
-    "passed": 58,
+    "candidate_streams": 116,
+    "passed": 60,
     "geo_restricted": 24,
-    "failed": 33,
+    "failed": 32,
     "checks": [
       {
         "channel": "La 1",
@@ -389,6 +389,13 @@
       {
         "channel": "Euronews",
         "source": "TDTChannels",
+        "url": "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8",
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
+      },
+      {
+        "channel": "Euronews",
+        "source": "Free-TV España",
         "url": "https://euronews-live-spa-es.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6571/bitok/eyJzdGlkIjoiMDA0YjY0NTMtYjY2MC00ZTZkLTlkNzEtMTk3YTM3ZDZhZWIxIiwibWt0IjoiZXMiLCJjaCI6NjU3MSwicHRmIjoxfQ==/26034/euronews-es.m3u8",
         "status": "failed",
         "reason": "HTTP Error 404: Not Found"
@@ -446,8 +453,8 @@
         "channel": "Real Madrid TV",
         "source": "TDTChannels",
         "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Real Madrid TV",
