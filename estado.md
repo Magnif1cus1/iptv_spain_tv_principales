@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-11-29T13:27:18+00:00`
+Actualizado: `2026-11-30T15:32:45+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **40**
-- Fuentes totales incluidas: **84**
+- Canales con al menos una fuente: **39**
+- Fuentes totales incluidas: **82**
 
 ## Fuentes encontradas
 
@@ -36,7 +36,6 @@ Actualizado: `2026-11-29T13:27:18+00:00`
 - À Punt: 1
 - ETB 1: 1
 - ETB 2: 1
-- Castilla-La Mancha Media: 2
 - Canal Extremadura: 1
 - TV Canaria: 2
 - TVG: 2
@@ -69,6 +68,7 @@ Actualizado: `2026-11-29T13:27:18+00:00`
 - Ten
 - GOL Play
 - Aragón TV
+- Castilla-La Mancha Media
 - IB3
 - TPA
 - La 7 Murcia
@@ -81,18 +81,19 @@ Actualizado: `2026-11-29T13:27:18+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 576 entradas
-- IPTV-org España: ok — 319 entradas
+- IPTV-org España: ok — 317 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 60
-- Conservados por restricción geográfica, sin comprobar: 24
+- Comprobados (manifiesto y fragmento): 57
+- Conservados por restricción geográfica, sin comprobar: 25
 - Descartados: 32
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
+- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -108,8 +109,6 @@ Actualizado: `2026-11-29T13:27:18+00:00`
 - Be Mad (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Neox (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Mega (Free-TV España): Descartado — HTTP Error 400: Bad Request
-- Atreseries (IPTV-org España): Descartado — HTTP Error 404: Not Found
-- Atreseries (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Atreseries (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Boing (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Squirrel (IPTV-org España): Descartado — HTTP Error 404: Not Found
@@ -143,6 +142,8 @@ Actualizado: `2026-11-29T13:27:18+00:00`
 - Aragón TV (Free-TV España): Descartado — <urlopen error [Errno -2] Name or service not known>
 - ETB 1 (TDTChannels): Descartado — Cifrado DRM/no compatible con la lista VLC
 - ETB 2 (TDTChannels): Descartado — Cifrado DRM/no compatible con la lista VLC
+- Castilla-La Mancha Media (TDTChannels): Descartado — HTTP Error 404: Not Found
+- Castilla-La Mancha Media (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Canal Extremadura (Teleonline): Descartado — <urlopen error [Errno -5] No address associated with hostname>
 - TV Canaria (Teleonline): Descartado — La respuesta no es un manifiesto HLS
 - IB3 (Free-TV España): Descartado — La respuesta no es un manifiesto HLS
