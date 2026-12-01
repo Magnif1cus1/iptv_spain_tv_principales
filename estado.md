@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-11-30T15:32:45+00:00`
+Actualizado: `2026-12-01T22:42:43+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **82**
+- Fuentes totales incluidas: **81**
 
 ## Fuentes encontradas
 
@@ -21,7 +21,7 @@ Actualizado: `2026-11-30T15:32:45+00:00`
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 3
+- Real Madrid TV: 2
 - Telemadrid: 1
 - La Otra: 1
 - Canal Sur Andalucía: 3
@@ -88,9 +88,9 @@ Actualizado: `2026-11-30T15:32:45+00:00`
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 57
+- Comprobados (manifiesto y fragmento): 56
 - Conservados por restricción geográfica, sin comprobar: 25
-- Descartados: 32
+- Descartados: 33
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
@@ -116,6 +116,7 @@ Actualizado: `2026-11-30T15:32:45+00:00`
 - BOM Cine (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
+- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found

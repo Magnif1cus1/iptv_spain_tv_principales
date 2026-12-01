@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T15:32:45+00:00",
+  "generated_at_utc": "2026-12-01T22:42:43+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -59,7 +59,7 @@
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
-    "Real Madrid TV": 3,
+    "Real Madrid TV": 2,
     "Telemadrid": 1,
     "La Otra": 1,
     "Canal Sur Andalucía": 3,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 82,
+  "total_stream_sources": 81,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -116,9 +116,9 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 114,
-    "passed": 57,
+    "passed": 56,
     "geo_restricted": 25,
-    "failed": 32,
+    "failed": 33,
     "checks": [
       {
         "channel": "La 1",
@@ -439,8 +439,8 @@
         "channel": "Real Madrid TV",
         "source": "TDTChannels",
         "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "HTTP Error 404: Not Found"
       },
       {
         "channel": "Real Madrid TV",
