@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T22:42:43+00:00",
+  "generated_at_utc": "2026-12-03T03:53:15+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -47,7 +47,7 @@
   ],
   "sources_per_channel": {
     "La 1": 2,
-    "La 2": 2,
+    "La 2": 3,
     "24h": 3,
     "Teledeporte": 2,
     "Clan": 4,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 81,
+  "total_stream_sources": 82,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 317
+      "entries": 303
     },
     {
       "name": "Free-TV España",
@@ -117,8 +117,8 @@
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 114,
     "passed": 56,
-    "geo_restricted": 25,
-    "failed": 33,
+    "geo_restricted": 26,
+    "failed": 32,
     "checks": [
       {
         "channel": "La 1",
@@ -151,9 +151,9 @@
       {
         "channel": "La 2",
         "source": "IPTV-org España",
-        "url": "https://cdn.jsdelivr.net/gh/Ignac16/voxel-tv@main/src/constants/channels/la2.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
+        "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "Antena 3",
@@ -439,15 +439,15 @@
         "channel": "Real Madrid TV",
         "source": "TDTChannels",
         "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Real Madrid TV",
         "source": "TDTChannels",
         "url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "HTTP Error 404: Not Found"
       },
       {
         "channel": "Real Madrid TV",
