@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-03T03:53:15+00:00`
+Actualizado: `2026-12-04T05:16:08+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **82**
+- Fuentes totales incluidas: **83**
 
 ## Fuentes encontradas
 
@@ -21,7 +21,7 @@ Actualizado: `2026-12-03T03:53:15+00:00`
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 2
+- Real Madrid TV: 3
 - Telemadrid: 1
 - La Otra: 1
 - Canal Sur Andalucía: 3
@@ -81,24 +81,24 @@ Actualizado: `2026-12-03T03:53:15+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 576 entradas
-- IPTV-org España: ok — 303 entradas
+- IPTV-org España: ok — 304 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 56
+- Comprobados (manifiesto y fragmento): 57
 - Conservados por restricción geográfica, sin comprobar: 26
-- Descartados: 32
+- Descartados: 31
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
+- 24h (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
+- 24h (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
@@ -116,7 +116,6 @@ Actualizado: `2026-12-03T03:53:15+00:00`
 - BOM Cine (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
