@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T05:16:08+00:00",
+  "generated_at_utc": "2026-12-05T13:24:37+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -116,8 +116,8 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 114,
-    "passed": 57,
-    "geo_restricted": 26,
+    "passed": 59,
+    "geo_restricted": 24,
     "failed": 31,
     "checks": [
       {
@@ -187,15 +187,15 @@
         "channel": "24h",
         "source": "TDTChannels",
         "url": "https://ztnr.rtve.es/ztnr/1694255.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "24h",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "24h",
