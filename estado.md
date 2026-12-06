@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-05T13:24:37+00:00`
+Actualizado: `2026-12-06T13:35:01+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
@@ -81,7 +81,7 @@ Actualizado: `2026-12-05T13:24:37+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 576 entradas
-- IPTV-org España: ok — 304 entradas
+- IPTV-org España: ok — 311 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
