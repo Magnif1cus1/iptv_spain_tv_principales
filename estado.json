@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T13:35:01+00:00",
+  "generated_at_utc": "2026-12-07T15:29:43+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -92,13 +92,13 @@
       "name": "TDTChannels",
       "url": "https://www.tdtchannels.com/lists/tv.m3u8",
       "status": "ok",
-      "entries": 576
+      "entries": 574
     },
     {
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 311
+      "entries": 316
     },
     {
       "name": "Free-TV España",
@@ -116,8 +116,8 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 114,
-    "passed": 59,
-    "geo_restricted": 24,
+    "passed": 57,
+    "geo_restricted": 26,
     "failed": 31,
     "checks": [
       {
@@ -138,8 +138,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "La 2",
@@ -152,8 +152,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "Antena 3",
@@ -752,15 +752,15 @@
       },
       {
         "channel": "Castilla-La Mancha Media",
-        "source": "TDTChannels",
-        "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8",
+        "source": "IPTV-org España",
+        "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8",
         "status": "failed",
         "reason": "HTTP Error 404: Not Found"
       },
       {
         "channel": "Castilla-La Mancha Media",
-        "source": "IPTV-org España",
-        "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8",
+        "source": "Teleonline",
+        "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/a.m3u8",
         "status": "failed",
         "reason": "HTTP Error 404: Not Found"
       },
