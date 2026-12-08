@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T15:29:43+00:00",
+  "generated_at_utc": "2026-12-08T15:33:21+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 316
+      "entries": 322
     },
     {
       "name": "Free-TV España",
