@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-08T15:33:21+00:00`
+Actualizado: `2026-12-09T17:58:05+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
@@ -88,13 +88,11 @@ Actualizado: `2026-12-08T15:33:21+00:00`
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 57
-- Conservados por restricción geográfica, sin comprobar: 26
+- Comprobados (manifiesto y fragmento): 59
+- Conservados por restricción geográfica, sin comprobar: 24
 - Descartados: 31
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
