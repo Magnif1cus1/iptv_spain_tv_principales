@@ -1,16 +1,16 @@
 # Estado de la lista
 
-Actualizado: `2026-12-09T17:58:05+00:00`
+Actualizado: `2026-12-10T19:45:15+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **83**
+- Fuentes totales incluidas: **82**
 
 ## Fuentes encontradas
 
 - La 1: 2
 - La 2: 3
-- 24h: 3
+- 24h: 2
 - Teledeporte: 2
 - Clan: 4
 - TRECE: 3
@@ -81,22 +81,25 @@ Actualizado: `2026-12-09T17:58:05+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 322 entradas
+- IPTV-org España: ok — 310 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 59
-- Conservados por restricción geográfica, sin comprobar: 24
-- Descartados: 31
+- Comprobados (manifiesto y fragmento): 56
+- Conservados por restricción geográfica, sin comprobar: 26
+- Descartados: 29
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
+- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
+- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
+- 24h (TDTChannels): Descartado — HTTP Error 500: Internal Server Error
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
@@ -109,9 +112,7 @@ Actualizado: `2026-12-09T17:58:05+00:00`
 - Mega (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Atreseries (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Boing (Free-TV España): Descartado — HTTP Error 400: Bad Request
-- Squirrel (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
-- BOM Cine (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -140,7 +141,6 @@ Actualizado: `2026-12-09T17:58:05+00:00`
 - Aragón TV (Free-TV España): Descartado — <urlopen error [Errno -2] Name or service not known>
 - ETB 1 (TDTChannels): Descartado — Cifrado DRM/no compatible con la lista VLC
 - ETB 2 (TDTChannels): Descartado — Cifrado DRM/no compatible con la lista VLC
-- Castilla-La Mancha Media (IPTV-org España): Descartado — HTTP Error 404: Not Found
 - Castilla-La Mancha Media (Teleonline): Descartado — HTTP Error 404: Not Found
 - Canal Extremadura (Teleonline): Descartado — <urlopen error [Errno -5] No address associated with hostname>
 - TV Canaria (Teleonline): Descartado — La respuesta no es un manifiesto HLS

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T17:58:05+00:00",
+  "generated_at_utc": "2026-12-10T19:45:15+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -48,7 +48,7 @@
   "sources_per_channel": {
     "La 1": 2,
     "La 2": 3,
-    "24h": 3,
+    "24h": 2,
     "Teledeporte": 2,
     "Clan": 4,
     "TRECE": 3,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 83,
+  "total_stream_sources": 82,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 322
+      "entries": 310
     },
     {
       "name": "Free-TV España",
@@ -115,10 +115,10 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 114,
-    "passed": 59,
-    "geo_restricted": 24,
-    "failed": 31,
+    "candidate_streams": 111,
+    "passed": 56,
+    "geo_restricted": 26,
+    "failed": 29,
     "checks": [
       {
         "channel": "La 1",
@@ -138,8 +138,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "La 2",
@@ -152,8 +152,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "Antena 3",
@@ -187,8 +187,8 @@
         "channel": "24h",
         "source": "TDTChannels",
         "url": "https://ztnr.rtve.es/ztnr/1694255.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "HTTP Error 500: Internal Server Error"
       },
       {
         "channel": "24h",
@@ -339,13 +339,6 @@
       },
       {
         "channel": "Squirrel",
-        "source": "IPTV-org España",
-        "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale1/master.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
-      },
-      {
-        "channel": "Squirrel",
         "source": "Free-TV España",
         "url": "https://tsw.streamingwebtv24.it:1936/inteccdn1/inteccdn1/playlist.m3u8",
         "status": "failed",
@@ -357,13 +350,6 @@
         "url": "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "BOM Cine",
-        "source": "IPTV-org España",
-        "url": "https://cdn78-at.azotosolutions.com/cdnedge39/Canale3/master.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
       },
       {
         "channel": "BOM Cine",
@@ -749,13 +735,6 @@
         "url": "https://multimedia.eitb.eus/live-content/etb2hd-hls/master.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "Castilla-La Mancha Media",
-        "source": "IPTV-org España",
-        "url": "https://cdnapisec.kaltura.com/p/2288691/sp/228869100/playManifest/entryId/1_gnz6ity9/protocol/https/format/applehttp/flavorIds/1_a9gxgxzy,1_v71ryg4b,1_vbfvtjw6,1_obo1bqsx,1_3shk3s5d/a.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
       },
       {
         "channel": "Castilla-La Mancha Media",
