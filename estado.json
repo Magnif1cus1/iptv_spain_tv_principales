@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T19:45:15+00:00",
+  "generated_at_utc": "2026-12-11T20:57:44+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -48,7 +48,7 @@
   "sources_per_channel": {
     "La 1": 2,
     "La 2": 3,
-    "24h": 2,
+    "24h": 3,
     "Teledeporte": 2,
     "Clan": 4,
     "TRECE": 3,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 82,
+  "total_stream_sources": 83,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 310
+      "entries": 319
     },
     {
       "name": "Free-TV España",
@@ -116,9 +116,9 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 111,
-    "passed": 56,
+    "passed": 57,
     "geo_restricted": 26,
-    "failed": 29,
+    "failed": 28,
     "checks": [
       {
         "channel": "La 1",
@@ -187,8 +187,8 @@
         "channel": "24h",
         "source": "TDTChannels",
         "url": "https://ztnr.rtve.es/ztnr/1694255.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 500: Internal Server Error"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "24h",

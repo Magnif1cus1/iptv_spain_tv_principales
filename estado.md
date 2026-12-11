@@ -1,16 +1,16 @@
 # Estado de la lista
 
-Actualizado: `2026-12-10T19:45:15+00:00`
+Actualizado: `2026-12-11T20:57:44+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **82**
+- Fuentes totales incluidas: **83**
 
 ## Fuentes encontradas
 
 - La 1: 2
 - La 2: 3
-- 24h: 2
+- 24h: 3
 - Teledeporte: 2
 - Clan: 4
 - TRECE: 3
@@ -81,16 +81,16 @@ Actualizado: `2026-12-10T19:45:15+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 310 entradas
+- IPTV-org España: ok — 319 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 56
+- Comprobados (manifiesto y fragmento): 57
 - Conservados por restricción geográfica, sin comprobar: 26
-- Descartados: 29
+- Descartados: 28
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
@@ -99,7 +99,6 @@ Actualizado: `2026-12-10T19:45:15+00:00`
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
-- 24h (TDTChannels): Descartado — HTTP Error 500: Internal Server Error
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
