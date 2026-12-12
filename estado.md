@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-11T20:57:44+00:00`
+Actualizado: `2026-12-12T19:43:05+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
@@ -81,20 +81,18 @@ Actualizado: `2026-12-11T20:57:44+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 319 entradas
+- IPTV-org España: ok — 291 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 577 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 57
-- Conservados por restricción geográfica, sin comprobar: 26
+- Comprobados (manifiesto y fragmento): 59
+- Conservados por restricción geográfica, sin comprobar: 24
 - Descartados: 28
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
