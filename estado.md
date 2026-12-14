@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-13T19:09:28+00:00`
+Actualizado: `2026-12-14T20:58:18+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
@@ -100,7 +100,7 @@ Actualizado: `2026-12-13T19:09:28+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
+- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request

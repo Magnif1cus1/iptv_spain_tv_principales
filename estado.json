@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T19:09:28+00:00",
+  "generated_at_utc": "2026-12-14T20:58:18+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -223,7 +223,7 @@
         "source": "Teleonline",
         "url": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
         "status": "failed",
-        "reason": "Cifrado DRM/no compatible con la lista VLC"
+        "reason": "HTTP Error 500: Internal Server Error"
       },
       {
         "channel": "Clan",
