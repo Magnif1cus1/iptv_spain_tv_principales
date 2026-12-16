@@ -15,12 +15,12 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 
 #EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="Favoritos España" tvg-name="La 2",La 2 — Fuente 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
-
-#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="Favoritos España" tvg-name="La 2",La 2 — Fuente 2 [restricción geográfica]
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 
-#EXTINF:-1 tvg-name="La 2" tvg-id="La2.es@SD" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Favoritos España",La 2 — Fuente 3 [restricción geográfica]
+#EXTINF:-1 tvg-id="La2.TV" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="Favoritos España" tvg-name="La 2",La 2 — Fuente 2
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
+
+#EXTINF:-1 tvg-name="La 2" tvg-id="La2.es@SD" tvg-logo="https://i.ibb.co/rfsr9PSh/La-2.png" group-title="Favoritos España",La 2 — Fuente 3
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
 
 #EXTINF:-1 tvg-id="24Horas.TV" tvg-logo="https://pbs.twimg.com/profile_images/1634293543987453954/mb1Rzmso_200x200.jpg" group-title="Favoritos España" tvg-name="24h",24h — Fuente 1
@@ -65,8 +65,14 @@ https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="Euronews.TV" tvg-logo="https://graph.facebook.com/es.euronews/picture?width=200&height=200" group-title="Favoritos España" tvg-name="Euronews",Euronews
 https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="Favoritos España" tvg-name="El Toro TV",El Toro TV
+#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="Favoritos España" tvg-name="El Toro TV",El Toro TV — Fuente 1
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="Favoritos España" tvg-name="El Toro TV",El Toro TV — Fuente 2
 https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:-1 tvg-name="El Toro TV" tvg-id="ElToroTV.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/93/Eltorotv.png" group-title="Favoritos España",El Toro TV — Fuente 3
+https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
 
 #EXTINF:-1 tvg-id="Negocios.TV" tvg-logo="https://graph.facebook.com/Negociostele/picture?width=200&height=200" group-title="Favoritos España" tvg-name="Negocios TV",Negocios TV — Fuente 1
 https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8

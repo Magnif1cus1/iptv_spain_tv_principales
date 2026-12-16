@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-16T00:26:20+00:00`
+Actualizado: `2026-12-16T15:26:13+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **82**
+- Fuentes totales incluidas: **84**
 
 ## Fuentes encontradas
 
@@ -17,7 +17,7 @@ Actualizado: `2026-12-16T00:26:20+00:00`
 - Squirrel: 1
 - BOM Cine: 1
 - Euronews: 1
-- El Toro TV: 1
+- El Toro TV: 3
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
@@ -88,13 +88,11 @@ Actualizado: `2026-12-16T00:26:20+00:00`
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 56
-- Conservados por restricción geográfica, sin comprobar: 26
-- Descartados: 30
+- Comprobados (manifiesto y fragmento): 60
+- Conservados por restricción geográfica, sin comprobar: 24
+- Descartados: 28
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -114,8 +112,6 @@ Actualizado: `2026-12-16T00:26:20+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
-- El Toro TV (TDTChannels): Descartado — The read operation timed out
-- El Toro TV (IPTV-org España): Descartado — <urlopen error timed out>
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
