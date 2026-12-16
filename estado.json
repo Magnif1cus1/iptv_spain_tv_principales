@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T20:58:18+00:00",
+  "generated_at_utc": "2026-12-16T00:26:20+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -46,16 +46,16 @@
     "La 7 Castilla y León"
   ],
   "sources_per_channel": {
-    "La 1": 2,
+    "La 1": 3,
     "La 2": 3,
     "24h": 3,
     "Teledeporte": 2,
     "Clan": 4,
-    "TRECE": 3,
+    "TRECE": 2,
     "Squirrel": 1,
     "BOM Cine": 1,
     "Euronews": 1,
-    "El Toro TV": 2,
+    "El Toro TV": 1,
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 83,
+  "total_stream_sources": 82,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 314
+      "entries": 321
     },
     {
       "name": "Free-TV España",
@@ -115,10 +115,10 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 111,
-    "passed": 57,
+    "candidate_streams": 112,
+    "passed": 56,
     "geo_restricted": 26,
-    "failed": 28,
+    "failed": 30,
     "checks": [
       {
         "channel": "La 1",
@@ -131,6 +131,13 @@
         "channel": "La 1",
         "source": "TDTChannels",
         "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]",
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
+      },
+      {
+        "channel": "La 1",
+        "source": "IPTV-org España",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
         "status": "ok",
         "check": "hls_manifest_and_segment"
       },
@@ -223,7 +230,7 @@
         "source": "Teleonline",
         "url": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
         "status": "failed",
-        "reason": "HTTP Error 500: Internal Server Error"
+        "reason": "Cifrado DRM/no compatible con la lista VLC"
       },
       {
         "channel": "Clan",
@@ -285,13 +292,6 @@
         "channel": "TRECE",
         "source": "TDTChannels",
         "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "TRECE",
-        "source": "IPTV-org España",
-        "url": "https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
       },
@@ -376,8 +376,8 @@
         "channel": "El Toro TV",
         "source": "TDTChannels",
         "url": "https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "The read operation timed out"
       },
       {
         "channel": "El Toro TV",
@@ -385,6 +385,13 @@
         "url": "https://edge-nodo-002.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
+      },
+      {
+        "channel": "El Toro TV",
+        "source": "IPTV-org España",
+        "url": "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
+        "status": "failed",
+        "reason": "<urlopen error timed out>"
       },
       {
         "channel": "Negocios TV",

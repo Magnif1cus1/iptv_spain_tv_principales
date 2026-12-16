@@ -1,23 +1,23 @@
 # Estado de la lista
 
-Actualizado: `2026-12-14T20:58:18+00:00`
+Actualizado: `2026-12-16T00:26:20+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **83**
+- Fuentes totales incluidas: **82**
 
 ## Fuentes encontradas
 
-- La 1: 2
+- La 1: 3
 - La 2: 3
 - 24h: 3
 - Teledeporte: 2
 - Clan: 4
-- TRECE: 3
+- TRECE: 2
 - Squirrel: 1
 - BOM Cine: 1
 - Euronews: 1
-- El Toro TV: 2
+- El Toro TV: 1
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
@@ -81,16 +81,16 @@ Actualizado: `2026-12-14T20:58:18+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 574 entradas
-- IPTV-org España: ok — 314 entradas
+- IPTV-org España: ok — 321 entradas
 - Free-TV España: ok — 48 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 57
+- Comprobados (manifiesto y fragmento): 56
 - Conservados por restricción geográfica, sin comprobar: 26
-- Descartados: 28
+- Descartados: 30
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
@@ -100,7 +100,7 @@ Actualizado: `2026-12-14T20:58:18+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
+- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -114,6 +114,8 @@ Actualizado: `2026-12-14T20:58:18+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
+- El Toro TV (TDTChannels): Descartado — The read operation timed out
+- El Toro TV (IPTV-org España): Descartado — <urlopen error timed out>
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
