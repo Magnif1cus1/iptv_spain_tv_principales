@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T10:36:05+00:00",
+  "generated_at_utc": "2026-12-19T10:05:28+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 325
+      "entries": 328
     },
     {
       "name": "Free-TV España",
@@ -116,8 +116,8 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 112,
-    "passed": 60,
-    "geo_restricted": 24,
+    "passed": 58,
+    "geo_restricted": 26,
     "failed": 28,
     "checks": [
       {
@@ -145,8 +145,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "La 2",
@@ -159,8 +159,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "Antena 3",
