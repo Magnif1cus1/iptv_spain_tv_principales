@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T10:05:28+00:00",
+  "generated_at_utc": "2026-12-20T10:11:18+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -19,7 +19,7 @@
     }
   ],
   "requested_channels": 62,
-  "available_channels": 39,
+  "available_channels": 38,
   "missing_channels": [
     "Antena 3",
     "Cuatro",
@@ -38,6 +38,7 @@
     "DKISS",
     "Ten",
     "GOL Play",
+    "Telemadrid",
     "Aragón TV",
     "Castilla-La Mancha Media",
     "IB3",
@@ -59,8 +60,7 @@
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
-    "Real Madrid TV": 3,
-    "Telemadrid": 1,
+    "Real Madrid TV": 2,
     "La Otra": 1,
     "Canal Sur Andalucía": 3,
     "Canal Sur 2": 2,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 84,
+  "total_stream_sources": 82,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,13 +98,13 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 328
+      "entries": 327
     },
     {
       "name": "Free-TV España",
       "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_spain.m3u8",
       "status": "ok",
-      "entries": 48
+      "entries": 49
     },
     {
       "name": "Teleonline",
@@ -117,8 +117,8 @@
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 112,
     "passed": 58,
-    "geo_restricted": 26,
-    "failed": 28,
+    "geo_restricted": 24,
+    "failed": 30,
     "checks": [
       {
         "channel": "La 1",
@@ -145,8 +145,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "La 2",
@@ -159,8 +159,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Antena 3",
@@ -446,15 +446,15 @@
         "channel": "Real Madrid TV",
         "source": "IPTV-org España",
         "url": "http://90.163.85.113:8093/stream/26/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "<urlopen error timed out>"
       },
       {
         "channel": "Telemadrid",
         "source": "IPTV-org España",
         "url": "https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "La respuesta no es un manifiesto HLS"
       },
       {
         "channel": "Telemadrid",

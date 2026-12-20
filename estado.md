@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-19T10:05:28+00:00`
+Actualizado: `2026-12-20T10:11:18+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **39**
-- Fuentes totales incluidas: **84**
+- Canales con al menos una fuente: **38**
+- Fuentes totales incluidas: **82**
 
 ## Fuentes encontradas
 
@@ -21,8 +21,7 @@ Actualizado: `2026-12-19T10:05:28+00:00`
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
-- Real Madrid TV: 3
-- Telemadrid: 1
+- Real Madrid TV: 2
 - La Otra: 1
 - Canal Sur Andalucía: 3
 - Canal Sur 2: 2
@@ -67,6 +66,7 @@ Actualizado: `2026-12-19T10:05:28+00:00`
 - DKISS
 - Ten
 - GOL Play
+- Telemadrid
 - Aragón TV
 - Castilla-La Mancha Media
 - IB3
@@ -81,20 +81,18 @@ Actualizado: `2026-12-19T10:05:28+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 575 entradas
-- IPTV-org España: ok — 328 entradas
-- Free-TV España: ok — 48 entradas
+- IPTV-org España: ok — 327 entradas
+- Free-TV España: ok — 49 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
 - Comprobados (manifiesto y fragmento): 58
-- Conservados por restricción geográfica, sin comprobar: 26
-- Descartados: 28
+- Conservados por restricción geográfica, sin comprobar: 24
+- Descartados: 30
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
@@ -114,6 +112,8 @@ Actualizado: `2026-12-19T10:05:28+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
+- Real Madrid TV (IPTV-org España): Descartado — <urlopen error timed out>
+- Telemadrid (IPTV-org España): Descartado — La respuesta no es un manifiesto HLS
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
