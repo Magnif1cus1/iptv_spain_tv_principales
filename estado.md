@@ -1,6 +1,6 @@
 # Estado de la lista
 
-Actualizado: `2026-12-21T11:53:27+00:00`
+Actualizado: `2026-12-22T11:40:52+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **44**
@@ -114,7 +114,7 @@ Actualizado: `2026-12-21T11:53:27+00:00`
 - Squirrel (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - BOM Cine (Free-TV España): Descartado — HTTP Error 403: Forbidden
 - Euronews (Free-TV España): Descartado — HTTP Error 404: Not Found
-- Real Madrid TV (IPTV-org España): Descartado — <urlopen error timed out>
+- Real Madrid TV (TDTChannels): Descartado — HTTP Error 404: Not Found
 - Telemadrid (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - La Otra (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Canal Sur Andalucía (Free-TV España): Descartado — HTTP Error 404: Not Found
