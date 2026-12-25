@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-24T11:32:58+00:00`
+Actualizado: `2026-12-25T11:34:50+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **44**
-- Fuentes totales incluidas: **88**
+- Canales con al menos una fuente: **45**
+- Fuentes totales incluidas: **89**
 
 ## Fuentes encontradas
 
@@ -16,6 +16,7 @@ Actualizado: `2026-12-24T11:32:58+00:00`
 - Teledeporte: 2
 - Clan: 4
 - Divinity: 1
+- Be Mad: 1
 - TRECE: 2
 - Neox: 1
 - DKISS: 1
@@ -59,7 +60,6 @@ Actualizado: `2026-12-24T11:32:58+00:00`
 - Telecinco
 - FDF
 - Energy
-- Be Mad
 - DMAX
 - Nova
 - Mega
@@ -81,20 +81,18 @@ Actualizado: `2026-12-24T11:32:58+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 575 entradas
-- IPTV-org España: ok — 340 entradas
+- IPTV-org España: ok — 348 entradas
 - Free-TV España: ok — 49 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 62
-- Conservados por restricción geográfica, sin comprobar: 26
+- Comprobados (manifiesto y fragmento): 65
+- Conservados por restricción geográfica, sin comprobar: 24
 - Descartados: 29
 
 - La 1 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- La 2 (IPTV-org España): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Antena 3 (Free-TV España): Descartado — <urlopen error [Errno 111] Connection refused>
 - Cuatro (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-24T11:32:58+00:00",
+  "generated_at_utc": "2026-12-25T11:34:50+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -19,13 +19,12 @@
     }
   ],
   "requested_channels": 62,
-  "available_channels": 44,
+  "available_channels": 45,
   "missing_channels": [
     "Antena 3",
     "Telecinco",
     "FDF",
     "Energy",
-    "Be Mad",
     "DMAX",
     "Nova",
     "Mega",
@@ -49,6 +48,7 @@
     "Teledeporte": 2,
     "Clan": 4,
     "Divinity": 1,
+    "Be Mad": 1,
     "TRECE": 2,
     "Neox": 1,
     "DKISS": 1,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 88,
+  "total_stream_sources": 89,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 340
+      "entries": 348
     },
     {
       "name": "Free-TV España",
@@ -115,9 +115,9 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 117,
-    "passed": 62,
-    "geo_restricted": 26,
+    "candidate_streams": 118,
+    "passed": 65,
+    "geo_restricted": 24,
     "failed": 29,
     "checks": [
       {
@@ -145,8 +145,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "La 2",
@@ -159,8 +159,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "geo_restricted",
-        "reason": "HTTP Error 403: Geoblock"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Antena 3",
@@ -301,6 +301,13 @@
         "url": "https://directos.divinity.es/orilinear04/live/linear04/main/main.isml/main-audio_spa=128000-video=1500000.m3u8",
         "status": "failed",
         "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "channel": "Be Mad",
+        "source": "IPTV-org España",
+        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8",
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Be Mad",
