@@ -1,10 +1,10 @@
 # Estado de la lista
 
-Actualizado: `2026-12-25T11:34:50+00:00`
+Actualizado: `2026-12-26T11:00:20+00:00`
 
 - Canales solicitados: **62**
 - Canales con al menos una fuente: **45**
-- Fuentes totales incluidas: **89**
+- Fuentes totales incluidas: **88**
 
 ## Fuentes encontradas
 
@@ -23,7 +23,7 @@ Actualizado: `2026-12-25T11:34:50+00:00`
 - Squirrel: 1
 - BOM Cine: 1
 - Euronews: 1
-- El Toro TV: 3
+- El Toro TV: 2
 - Negocios TV: 2
 - El País: 1
 - RNE para todos: 2
@@ -88,7 +88,7 @@ Actualizado: `2026-12-25T11:34:50+00:00`
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 65
+- Comprobados (manifiesto y fragmento): 64
 - Conservados por restricción geográfica, sin comprobar: 24
 - Descartados: 29
 
@@ -98,7 +98,7 @@ Actualizado: `2026-12-25T11:34:50+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
+- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request

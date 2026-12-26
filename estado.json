@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T11:34:50+00:00",
+  "generated_at_utc": "2026-12-26T11:00:20+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -55,7 +55,7 @@
     "Squirrel": 1,
     "BOM Cine": 1,
     "Euronews": 1,
-    "El Toro TV": 3,
+    "El Toro TV": 2,
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 89,
+  "total_stream_sources": 88,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -115,8 +115,8 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 118,
-    "passed": 65,
+    "candidate_streams": 117,
+    "passed": 64,
     "geo_restricted": 24,
     "failed": 29,
     "checks": [
@@ -137,7 +137,7 @@
       {
         "channel": "La 1",
         "source": "IPTV-org España",
-        "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D",
+        "url": "https://stream.ads.ottera.tv/playlist.m3u8?app_bundle=[APP_BUNDLE]&avod=1&coppa=0&did=[DEVICE_ID]&dnt=[DNS]&ifa_type=[IFA_TYPE]&ip=[IP]&is_lat=[LMT]&network_id=15619&td=6&ua=[UA]&us_privacy=[US_PRIVACY]",
         "status": "ok",
         "check": "hls_manifest_and_segment"
       },
@@ -244,7 +244,7 @@
         "source": "Teleonline",
         "url": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
         "status": "failed",
-        "reason": "Cifrado DRM/no compatible con la lista VLC"
+        "reason": "HTTP Error 500: Internal Server Error"
       },
       {
         "channel": "Clan",
@@ -429,13 +429,6 @@
         "check": "hls_manifest_and_segment"
       },
       {
-        "channel": "El Toro TV",
-        "source": "IPTV-org España",
-        "url": "https://edge-nodo-003.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
-      },
-      {
         "channel": "Negocios TV",
         "source": "TDTChannels",
         "url": "https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8",
@@ -444,7 +437,7 @@
       },
       {
         "channel": "Negocios TV",
-        "source": "IPTV-org España",
+        "source": "Free-TV España",
         "url": "https://streaming013.gestec-video.com/hls/negociostv.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
