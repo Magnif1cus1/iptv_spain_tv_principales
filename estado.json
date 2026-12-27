@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-26T11:00:20+00:00",
+  "generated_at_utc": "2026-12-27T11:11:58+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -19,7 +19,7 @@
     }
   ],
   "requested_channels": 62,
-  "available_channels": 45,
+  "available_channels": 44,
   "missing_channels": [
     "Antena 3",
     "Telecinco",
@@ -37,7 +37,8 @@
     "IB3",
     "TPA",
     "La 7 Murcia",
-    "La 7 Castilla y León"
+    "La 7 Castilla y León",
+    "La 8 Mediterráneo"
   ],
   "sources_per_channel": {
     "La 1": 3,
@@ -82,11 +83,10 @@
     "TeleVigo": 2,
     "betevé": 2,
     "Bon Dia TV": 2,
-    "La 8 Mediterráneo": 1,
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 88,
+  "total_stream_sources": 87,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -116,9 +116,9 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 117,
-    "passed": 64,
-    "geo_restricted": 24,
-    "failed": 29,
+    "passed": 61,
+    "geo_restricted": 26,
+    "failed": 30,
     "checks": [
       {
         "channel": "La 1",
@@ -145,8 +145,8 @@
         "channel": "La 2",
         "source": "TDTChannels",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "La 2",
@@ -159,8 +159,8 @@
         "channel": "La 2",
         "source": "IPTV-org España",
         "url": "https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "geo_restricted",
+        "reason": "HTTP Error 403: Geoblock"
       },
       {
         "channel": "Antena 3",
@@ -244,7 +244,7 @@
         "source": "Teleonline",
         "url": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
         "status": "failed",
-        "reason": "HTTP Error 500: Internal Server Error"
+        "reason": "Cifrado DRM/no compatible con la lista VLC"
       },
       {
         "channel": "Clan",
@@ -915,8 +915,8 @@
         "channel": "La 8 Mediterráneo",
         "source": "TDTChannels",
         "url": "https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
+        "status": "failed",
+        "reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1035)>"
       },
       {
         "channel": "Distrito TV",
