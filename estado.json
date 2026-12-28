@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T11:11:58+00:00",
+  "generated_at_utc": "2026-12-28T13:13:28+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -19,17 +19,23 @@
     }
   ],
   "requested_channels": 62,
-  "available_channels": 44,
+  "available_channels": 38,
   "missing_channels": [
     "Antena 3",
+    "Cuatro",
     "Telecinco",
+    "laSexta",
     "FDF",
     "Energy",
+    "Divinity",
+    "Be Mad",
     "DMAX",
+    "Neox",
     "Nova",
     "Mega",
     "Atreseries",
     "Boing",
+    "DKISS",
     "Ten",
     "GOL Play",
     "Aragón TV",
@@ -43,16 +49,10 @@
   "sources_per_channel": {
     "La 1": 3,
     "La 2": 3,
-    "Cuatro": 1,
-    "laSexta": 1,
     "24h": 3,
     "Teledeporte": 2,
     "Clan": 4,
-    "Divinity": 1,
-    "Be Mad": 1,
     "TRECE": 2,
-    "Neox": 1,
-    "DKISS": 1,
     "Squirrel": 1,
     "BOM Cine": 1,
     "Euronews": 1,
@@ -86,7 +86,7 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 87,
+  "total_stream_sources": 81,
   "source_results": [
     {
       "name": "TDTChannels",
@@ -98,7 +98,7 @@
       "name": "IPTV-org España",
       "url": "https://iptv-org.github.io/iptv/countries/es.m3u",
       "status": "ok",
-      "entries": 348
+      "entries": 318
     },
     {
       "name": "Free-TV España",
@@ -115,8 +115,8 @@
   ],
   "validation": {
     "mode": "hls_manifest_and_segment",
-    "candidate_streams": 117,
-    "passed": 61,
+    "candidate_streams": 111,
+    "passed": 55,
     "geo_restricted": 26,
     "failed": 30,
     "checks": [
@@ -171,13 +171,6 @@
       },
       {
         "channel": "Cuatro",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "Cuatro",
         "source": "Free-TV España",
         "url": "https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8",
         "status": "failed",
@@ -189,13 +182,6 @@
         "url": "https://livehlsdai-i.akamaihd.net/hls/live/571640/telecinco/bitrate_1.m3u8",
         "status": "failed",
         "reason": "HTTP Error 400: Bad Request"
-      },
-      {
-        "channel": "laSexta",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "laSexta",
@@ -244,7 +230,7 @@
         "source": "Teleonline",
         "url": "https://ztnr.rtve.es/ztnr/1712295.m3u8",
         "status": "failed",
-        "reason": "Cifrado DRM/no compatible con la lista VLC"
+        "reason": "HTTP Error 500: Internal Server Error"
       },
       {
         "channel": "Clan",
@@ -290,24 +276,10 @@
       },
       {
         "channel": "Divinity",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "Divinity",
         "source": "Free-TV España",
         "url": "https://directos.divinity.es/orilinear04/live/linear04/main/main.isml/main-audio_spa=128000-video=1500000.m3u8",
         "status": "failed",
         "reason": "HTTP Error 403: Forbidden"
-      },
-      {
-        "channel": "Be Mad",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Be Mad",
@@ -327,13 +299,6 @@
         "channel": "TRECE",
         "source": "Teleonline",
         "url": "https://live-edge-eu-1.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/liveld/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
-      },
-      {
-        "channel": "Neox",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8",
         "status": "ok",
         "check": "hls_manifest_and_segment"
       },
@@ -364,13 +329,6 @@
         "url": "https://mdslivehls-i.akamaihd.net/hls/live/571647/boing/bitrate_1.m3u8",
         "status": "failed",
         "reason": "HTTP Error 400: Bad Request"
-      },
-      {
-        "channel": "DKISS",
-        "source": "IPTV-org España",
-        "url": "http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8",
-        "status": "ok",
-        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Squirrel",

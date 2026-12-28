@@ -1,25 +1,19 @@
 # Estado de la lista
 
-Actualizado: `2026-12-27T11:11:58+00:00`
+Actualizado: `2026-12-28T13:13:28+00:00`
 
 - Canales solicitados: **62**
-- Canales con al menos una fuente: **44**
-- Fuentes totales incluidas: **87**
+- Canales con al menos una fuente: **38**
+- Fuentes totales incluidas: **81**
 
 ## Fuentes encontradas
 
 - La 1: 3
 - La 2: 3
-- Cuatro: 1
-- laSexta: 1
 - 24h: 3
 - Teledeporte: 2
 - Clan: 4
-- Divinity: 1
-- Be Mad: 1
 - TRECE: 2
-- Neox: 1
-- DKISS: 1
 - Squirrel: 1
 - BOM Cine: 1
 - Euronews: 1
@@ -56,14 +50,20 @@ Actualizado: `2026-12-27T11:11:58+00:00`
 ## Canales sin fuente publicada
 
 - Antena 3
+- Cuatro
 - Telecinco
+- laSexta
 - FDF
 - Energy
+- Divinity
+- Be Mad
 - DMAX
+- Neox
 - Nova
 - Mega
 - Atreseries
 - Boing
+- DKISS
 - Ten
 - GOL Play
 - Aragón TV
@@ -81,14 +81,14 @@ Actualizado: `2026-12-27T11:11:58+00:00`
 ## Listas consultadas
 
 - TDTChannels: ok — 575 entradas
-- IPTV-org España: ok — 348 entradas
+- IPTV-org España: ok — 318 entradas
 - Free-TV España: ok — 49 entradas
 - Teleonline: ok — 580 entradas
 
 ## Comprobación de enlaces
 
 - Modo: hls_manifest_and_segment
-- Comprobados (manifiesto y fragmento): 61
+- Comprobados (manifiesto y fragmento): 55
 - Conservados por restricción geográfica, sin comprobar: 26
 - Descartados: 30
 
@@ -100,7 +100,7 @@ Actualizado: `2026-12-27T11:11:58+00:00`
 - Telecinco (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - laSexta (Free-TV España): Descartado — HTTP Error 400: Bad Request
 - Teledeporte (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
-- Teledeporte (Teleonline): Descartado — Cifrado DRM/no compatible con la lista VLC
+- Teledeporte (Teleonline): Descartado — HTTP Error 500: Internal Server Error
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - Clan (TDTChannels): Conservado por geobloqueo — HTTP Error 403: Geoblock
 - FDF (Free-TV España): Descartado — HTTP Error 400: Bad Request
