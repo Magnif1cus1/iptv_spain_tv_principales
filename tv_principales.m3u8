@@ -241,6 +241,9 @@ https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 #EXTINF:-1 tvg-id="BonDiaTV_CAT.TV" tvg-logo="https://www.bondiatv.org/img/icon/apple-touch-icon.png" group-title="Favoritos España" tvg-name="Bon Dia TV",Bon Dia TV — Fuente 2 [restricción geográfica]
 https://directes-tv-cat.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 
+#EXTINF:-1 tvg-id="8M.TV" tvg-logo="https://graph.facebook.com/la8mediterraneo/picture?width=200&height=200" group-title="Favoritos España" tvg-name="La 8 Mediterráneo",La 8 Mediterráneo
+https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
+
 #EXTINF:-1 tvg-id="Distrito.TV" tvg-logo="https://graph.facebook.com/2004860103163343/picture?width=200&height=200" group-title="Favoritos España" tvg-name="Distrito TV",Distrito TV — Fuente 1
 https://live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
 
