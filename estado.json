@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T11:55:53+00:00",
+  "generated_at_utc": "2026-12-31T12:23:23+00:00",
   "sources": [
     {
       "name": "TDTChannels",
@@ -59,7 +59,7 @@
     "Negocios TV": 2,
     "El País": 1,
     "RNE para todos": 2,
-    "Real Madrid TV": 2,
+    "Real Madrid TV": 3,
     "Telemadrid": 1,
     "La Otra": 1,
     "Canal Sur Andalucía": 3,
@@ -86,13 +86,13 @@
     "Distrito TV": 2,
     "Sol Música": 1
   },
-  "total_stream_sources": 82,
+  "total_stream_sources": 83,
   "source_results": [
     {
       "name": "TDTChannels",
       "url": "https://www.tdtchannels.com/lists/tv.m3u8",
       "status": "ok",
-      "entries": 575
+      "entries": 577
     },
     {
       "name": "IPTV-org España",
@@ -116,9 +116,9 @@
   "validation": {
     "mode": "hls_manifest_and_segment",
     "candidate_streams": 111,
-    "passed": 56,
+    "passed": 57,
     "geo_restricted": 26,
-    "failed": 29,
+    "failed": 28,
     "checks": [
       {
         "channel": "La 1",
@@ -425,8 +425,8 @@
         "channel": "Real Madrid TV",
         "source": "TDTChannels",
         "url": "https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8",
-        "status": "failed",
-        "reason": "HTTP Error 404: Not Found"
+        "status": "ok",
+        "check": "hls_manifest_and_segment"
       },
       {
         "channel": "Real Madrid TV",
